@@ -4,7 +4,7 @@
   "description": "Lruihao's Note - A front-end technical blog.",
   "scripts": {
     "algolia": "atomic-algolia",
-    "build": "hugo -v --gc --minify",
+    "build": "hugo --gc --minify",
     "server": "hugo server -D --disableFastRender --navigateToChanged --bind 0.0.0.0",
     "server:production": "npm run server -- --environment production",
     "update:theme": "git submodule update --remote --merge themes/FixIt && git add . && git commit -m ':arrow_up: Chore(theme): update FixIt version'",
