@@ -24,7 +24,7 @@ case $num in
     hugo server --disableFastRender --navigateToChanged --environment production --source=../ --bind 0.0.0.0
     ;;
   4)
-    hugo -v --gc --minify --source=../
+    hugo --gc --minify --source=../
     ;;
   5)
     sh submodule_sync.sh
